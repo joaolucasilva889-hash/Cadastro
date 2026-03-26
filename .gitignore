@@ -1,0 +1,13 @@
+# Ferramentas Internas
+.agents/
+.gemini/
+.DS_Store
+Thumbs.db
+
+# Temporários
+tmp/
+*.log
+error.log
+
+# Configurações locais (opcional se não quiser enviar as chaves, mas o Supabase Anon é seguro)
+# No entanto, recomendo que o usuário mantenha controles de chave restritos.
